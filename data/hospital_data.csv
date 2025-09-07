@@ -1,0 +1,9 @@
+Patient_ID,Age,Gender,Disease,Doctor,Admission_Date,Discharge_Date,Emergency,Bed_Number
+101,45,M,Cardiology,Dr. A,2025-09-01,2025-09-05,Yes,12
+102,30,F,Orthopedics,Dr. B,2025-09-03,2025-09-04,No,5
+103,60,M,Emergency,Dr. C,2025-09-06,2025-09-06,Yes,1
+104,25,F,General,Dr. D,2025-09-05,2025-09-07,No,8
+105,55,M,Cardiology,Dr. A,2025-09-07,2025-09-10,Yes,15
+106,40,F,Orthopedics,Dr. B,2025-09-08,2025-09-09,No,6
+107,35,M,Emergency,Dr. C,2025-09-09,2025-09-09,Yes,2
+108,28,F,General,Dr. D,2025-09-10,2025-09-12,No,9
